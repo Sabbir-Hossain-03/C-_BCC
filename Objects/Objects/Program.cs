@@ -1,10 +1,38 @@
 ﻿using System;
-
-public class HelloWorld
+namespace Objects
 {
-    public static void Main(string[] args)
+    public class HelloWorld
     {
-        Console.ReadKey();
+        public static void Main(string[] args)
+        {
+            // Class object = new Class();
+            Human human1 = new Human();
+            Human human2 = new Human();
+            human1.Name = "Rick";
+            human1.Age = 65;
+            human2.Name = "Morty";
+            human2.Age = 16;
+            human1.Introduce();
+            human1.HaveBirthday();
+            Console.WriteLine();
+            human2.Introduce();
+            human2.HaveBirthday();
+            Console.ReadKey();
+        }
+    }
+    class Human
+    {
+        public string Name;
+        public int Age;
+        public void Introduce()
+        {
+            Console.WriteLine($"Hello, my name is {Name} and I am {Age} years old.");
+        }
+        public void HaveBirthday()
+        {
+            Age++;
+            Console.WriteLine($"Happy Birthday! I am now {Age} years old.");
+        }
     }
 }
 
