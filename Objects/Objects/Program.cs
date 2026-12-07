@@ -22,9 +22,9 @@ namespace Objects
     }
     class Human
     {
-        public string Name;
+        public string Name;// Field
         public int Age;
-        public void Introduce()
+        public void Introduce()// Method
         {
             Console.WriteLine($"Hello, my name is {Name} and I am {Age} years old.");
         }
