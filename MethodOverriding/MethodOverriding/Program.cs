@@ -11,7 +11,7 @@ namespace MethodOverriding
             Cat cat = new Cat();
             dog.Sound();
             cat.Sound();
-            Console.ReadKey(); 
+            Console.ReadKey();
         }
     }
 
