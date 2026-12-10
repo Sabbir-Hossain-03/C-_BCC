@@ -25,14 +25,14 @@ namespace ArrayofObjects
             }
             Console.ReadKey();
         }
-        class Car
+        
+    }
+    class Car
+    {
+        public String model;
+        public Car(String model)
         {
-            public String model;
-            public Car(String model)
-            {
-                this.model = model;
-            }
+            this.model = model;
         }
     }
-
 }
