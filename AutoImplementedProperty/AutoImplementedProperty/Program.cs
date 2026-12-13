@@ -5,7 +5,7 @@ namespace AutoImplementedProperty
     {
         static void Main(string[] args)
         {
-            Car car1 = new Car("Toyota", "Camry", 2020);
+            Car car1 = new Car(Console.Read(), Console.Read(), int.Parse(Console.Read()));
             Car car2 = new Car("Honda", "Civic", 2019);
             Console.WriteLine(car1.ToString());
             Console.WriteLine(car2.ToString());
