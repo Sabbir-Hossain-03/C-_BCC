@@ -26,7 +26,7 @@ namespace GetterSetter
             {
                 if (value>500)
                 {
-                    speed = 500;
+                    Console.WriteLine("Speed cannot exceed 500.");
                 }
                 else
                 {
