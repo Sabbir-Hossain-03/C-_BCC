@@ -18,8 +18,8 @@ namespace Enums
             int radius = (int)PlanetRadius.Earth;
             double volume = Volume((Planets)radius);
             Console.WriteLine("Planet: " + Planets.Earth);
-            Console.WriteLine("Radius: " + radius);
-            Console.WriteLine("Volume: " + volume);
+            Console.WriteLine("Radius: " + radius + " km");
+            Console.WriteLine("Volume: " + volume + " km^3");
             Console.ReadKey();
         }
         public static double Volume(Planets radius)
