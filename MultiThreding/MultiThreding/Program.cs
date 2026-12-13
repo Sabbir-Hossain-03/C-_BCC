@@ -14,8 +14,8 @@ namespace MultiThreading
             //CountDown();
             //CountUp();
 
-            Thread thread1 = new Thread(CountDown);
-            Thread thread2 = new Thread(CountUp);
+            Thread thread1 = new Thread(() => CountDown("Timer #1"));
+            Thread thread2 = new Thread(() => CountUp("Timer #2"));
 
             thread1.Start();
             thread2.Start();
@@ -24,20 +24,20 @@ namespace MultiThreading
 
             Console.ReadKey();
         } 
-        public static void CountDown()
+        public static void CountDown(String name)
         {
             for (int i = 10; i >= 1; i--)
             {
-                Console.WriteLine("Timer #1 :" + i + "second");
+                Console.WriteLine("Timer #1 :" + i + " second");
                 Thread.Sleep(1000);
             }
             Console.WriteLine("Countdown finished.");
         }
-        public static void CountUp()
+        public static void CountUp(String name)
         {
             for (int i = 1; i <= 10; i++)
             {
-                Console.WriteLine("Timer #2 :" + i + "second");
+                Console.WriteLine("Timer #2 :" + i + " second");
                 Thread.Sleep(1000);
             }
             Console.WriteLine("Countup finished.");
