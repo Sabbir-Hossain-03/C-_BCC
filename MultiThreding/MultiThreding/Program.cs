@@ -11,8 +11,14 @@ namespace MultiThreading
             Thread mainThread = Thread.CurrentThread;
             mainThread.Name = "Main Thread";
             
-            CountDown();
-            CountUp();
+            //CountDown();
+            //CountUp();
+
+            Thread thread1 = new Thread(CountDown);
+            Thread thread2 = new Thread(CountUp);
+
+            thread1.Start();
+            thread2.Start();
 
             Console.WriteLine(mainThread.Name + " finished.");
 
